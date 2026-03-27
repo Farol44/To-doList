@@ -1,0 +1,9 @@
+PRIMARY_COLOR = "#3498db"
+SECONDARY_COLOR = "#2ecc71"
+BACKGROUND_COLOR = "#ecf0f1"
+TEXT_COLOR = "#2c3e50"
+GREEN_COLOR = "#d4edda"
+YELLOW_COLOR = "#fff3cd"
+FONT = ("Arial, sans-serif", 12)
+FONT_TITLE = ("Arial bold, bold", 20)
+FONT_THIN = ("Helvetica", 10)
