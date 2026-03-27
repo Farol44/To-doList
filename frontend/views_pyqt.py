@@ -1,6 +1,4 @@
 from PyQt6.QtWidgets import QWidget, QLabel, QLineEdit, QPushButton, QGridLayout, QFrame, QTextEdit
-from PyQt6.QtGui import QPixmap
-from PyQt6.QtCore import Qt
 from functools import partial
 from frontend.styles import *
 from backend.controllers import *
